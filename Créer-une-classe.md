@@ -1,3 +1,5 @@
+# Notre première classe
+
 ```python
 class Personne:
 
@@ -22,9 +24,9 @@ pierre.prenom
 pierre.age
 ```
 
----
+# Spécification de la classe
 
-Si on veut spécifier `pierre`, il faut ajouter des paramètres au constructeur :
+Si on souhaite spécifier `pierre`, il faut ajouter des paramètres au constructeur :
  
 ```python
 class Personne:
@@ -44,9 +46,9 @@ pierre.prenom
 pierre.age
 ```
 
----
+# Valeurs par défauts
 
-Pour définir des valeurs par défaut, il suffit de faire comme ci-dessous :
+On peut désirer que certaines propriétés de la classe possèdent une valeur par défaut.
 
 ```python
 class Personne:
@@ -64,4 +66,25 @@ pierre = Personne("Espieux", "Pierre")
 pierre.nom
 pierre.prenom
 pierre.age
+```
+
+# Ajout d'une méthode dans la classe
+
+```python
+class Personne:
+
+	def __init__(self, nom, prenom, age = 18):
+		self.nom = nom
+		self.prenom = prenom
+		self.age = age
+
+	def presente(self)
+		return "Bonjour je m'appelle " + self. prenom + " et j'ai " + self.age + "an."
+```
+
+**Exemple :**
+
+```python
+pierre = Personne("Espieux", "Pierre")
+pierre.presente()
 ```
