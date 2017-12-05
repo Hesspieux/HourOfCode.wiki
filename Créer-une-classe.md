@@ -78,8 +78,8 @@ class Personne:
 		self.prenom = prenom
 		self.age = age
 
-	def presente(self)
-		return "Bonjour je m'appelle " + self. prenom + " et j'ai " + self.age + "an."
+	def donne_ton_age(self)
+		return "Bonjour j'ai " + self.age + "an."
 ```
 
 - Comme pour le constructeur, toute méthode de classe doit être précédée du mot-clef `def`.
