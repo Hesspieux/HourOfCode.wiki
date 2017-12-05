@@ -7,7 +7,7 @@ def addionne(a, b):
 	return a + b
 ```
 
-**Exemple* :
+**Exemple :**
 
 ```python
 addtionne(2, 3)
