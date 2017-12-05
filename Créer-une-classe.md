@@ -11,7 +11,7 @@ class Personne:
 - `__init__()` est le constructeur de la classe. Il prend toujours en premier paramètre une variable appelée par convention `self`.
 - On déclare dans le constructeur toutes les variables de la classe.
 
-Exemple :
+**Exemple :**
 
 On crée un objet `pierre` de type `Personne`.
 
@@ -35,7 +35,7 @@ class Personne:
 		self.age = age
 ```
 
-Exemple :
+**Exemple :**
 
 ```python
 pierre = Personne("Espieux", "Pierre", 18)
@@ -57,7 +57,7 @@ class Personne:
 		self.age = age
 ```
 
-Exemple :
+**Exemple :**
 
 ```python
 pierre = Personne("Espieux", "Pierre")
