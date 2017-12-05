@@ -48,7 +48,7 @@ pierre.age
 
 # Valeurs par défauts
 
-On peut désirer que certaines propriétés de la classe possèdent une valeur par défaut. Ils deviennent donc facultatif pour la création d'un objet.
+On peut désirer que certaines propriétés de la classe possèdent une valeur par défaut. Ils deviennent donc facultatifs pour la création d'un objet.
 
 ```python
 class Personne:
