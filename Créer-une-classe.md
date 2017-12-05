@@ -82,6 +82,9 @@ class Personne:
 		return "Bonjour je m'appelle " + self. prenom + " et j'ai " + self.age + "an."
 ```
 
+- Comme pour le constructeur, toute méthode de classe doit être précédée du mot-clef `def`.
+- Une méthode peut renvoyer un résultat. Dans ce cas on utilise `return`.
+
 **Exemple :**
 
 ```python
