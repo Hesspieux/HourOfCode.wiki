@@ -1,4 +1,4 @@
-# Structure `if`
+# Structure en `if`
 
 ```python
 age = input("Donne-moi ton age:")
